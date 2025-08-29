@@ -1,0 +1,32 @@
+<div class="product-form">
+  <h2>Añadir Producto</h2>
+  <form (ngSubmit)="submit()">
+
+    <div class="form-group">
+      <input type="text" placeholder="Nombre" [(ngModel)]="name" name="name" />
+      <small class="error" *ngIf="errors['name']">{{ errors['name'] }}</small>
+    </div>
+
+    <div class="form-group">
+      <input type="number" placeholder="Precio" [(ngModel)]="price" name="price" />
+      <small class="error" *ngIf="errors['price']">{{ errors['price'] }}</small>
+    </div>
+
+    <div class="form-group">
+      <input type="text" placeholder="Imagen URL" [(ngModel)]="image" name="image" />
+      <small class="error" *ngIf="errors['image']">{{ errors['image'] }}</small>
+    </div>
+
+    <div class="form-group">
+      <input type="text" placeholder="Categoría" [(ngModel)]="category" name="category" />
+      <small class="error" *ngIf="errors['category']">{{ errors['category'] }}</small>
+    </div>
+
+    <div class="form-group">
+      <textarea placeholder="Descripción" [(ngModel)]="description" name="description"></textarea>
+    </div>
+
+    <button type="submit" [disabled]="hasErrors">Agregar Producto</button>
+
+  </form>
+</div>

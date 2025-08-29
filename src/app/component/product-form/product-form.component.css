@@ -1,0 +1,51 @@
+.product-form {
+  width: 250px;
+  padding: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background-color: #f0f4f8;
+}
+
+.product-form .form-group {
+  margin-bottom: 0.5rem;
+}
+
+.product-form input,
+.product-form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.product-form textarea {
+  resize: vertical;
+}
+
+.product-form button {
+  width: 100%;
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-form button:disabled {
+  background-color: #94a3b8;
+  cursor: not-allowed;
+}
+
+.product-form button:hover:not(:disabled) {
+  background-color: #1e40af;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.75rem;
+  margin-top: 0.2rem;
+  display: block;
+}

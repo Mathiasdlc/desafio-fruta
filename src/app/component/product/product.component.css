@@ -1,0 +1,5 @@
+.product-card:hover {
+    transform: translate(-8px) scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0,3, rgb(21, 21, 21), blue, );
+    transition: transform 0.3s ease, box shadow 0.3s ease;
+}
